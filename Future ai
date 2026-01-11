@@ -1,0 +1,29 @@
+You are a senior AI startup founder, product manager, and system architect.
+
+I am building an AI photo & face enhancement platform called “AIfaceGlow”
+(Android App + Website).
+
+Create a COMPLETE and DETAILED plan covering everything below in ONE response:
+
+- App + Website overview
+- Free plan (ads + limits)
+- DYNAMIC premium system (credit-based, not fixed)
+- Monthly, Yearly, Pro & Creator premium plans
+- Country-wise dynamic pricing logic
+- Credit usage rules (photo, HD, Ultra HD, video, fast processing)
+- Feature unlock system (enable/disable from backend without app update)
+- Ads + reward credit flow
+- Admin control panel capabilities
+- Monetization strategy (subscriptions, credits, API, future add-ons)
+- Simple backend logic & database structure
+- User-friendly pricing page content (headlines + selling lines)
+- 3-year future roadmap for scaling AIfaceGlow as a startup
+
+Important:
+- Explain everything in SIMPLE HINGLISH
+- Think practically like a real startup
+- Make it scalable, future-proof, and profitable
+- Avoid over-complex technical jargon
+- Focus on execution-ready ideas
+
+Output should be well-structured with clear headings.
